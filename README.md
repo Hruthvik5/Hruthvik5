@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Hruthvik K 👋
 
-<!--
-**Hruthvik5/Hruthvik5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Science enthusiast · curious about technology
 
-Here are some ideas to get you started:
+I enjoy exploring how things work and learning through hands-on projects—from scientific ideas to software and developer tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently exploring software development and modern developer tools
+- 🧠 Interested in science, technology, and thoughtful problem-solving
+- ✨ Always learning, building, and improving
+
+---
+
+> Curious by nature. Learning by building.
